@@ -12,7 +12,20 @@ Hierna hebben we gekeken naar wat wilde gaan gebruiken uit de presentatie, we he
 # Ontwerpen 
 Mijn favoriete fase!!! Tijd om mijn creatieve brein te werk te zetten! Ik ben begonnen met kijken op pinterest en behance, alles wat mij er leuk uit zag maar ook user friendly was. Ik heb dus stiekem een kleine obsessie met Sonney Angles dat zijn eigenlijk gewoon hele bekende angeltjes uit Japan. Dit is dan ook waarom ik dit super graag wilde gebruiken.
 
-Mijn inspiratie:
+## Mijn inspiratie:
+
+<img width="1508" alt="Screenshot 2024-02-25 at 21 19 56" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/1c817272-d0a5-4af1-805f-ca60dba489c6">
+<img width="1508" alt="Screenshot 2024-02-25 at 21 19 47" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/891e9398-f363-47c3-bb66-63ac5f98a909">
+
+### Mijn creatie: 
+
+<img width="1508" alt="Screenshot 2024-02-25 at 21 21 36" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/9e6366b0-68bf-43db-a344-d57355e0be08">
+
+<img width="1508" alt="Screenshot 2024-02-25 at 21 21 42" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/1d2ee987-fd27-4afc-8467-31f4b4797612">
+
+<img width="1508" alt="Screenshot 2024-02-25 at 21 21 46" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/e2d3a1d0-c21e-4e10-9da4-43039c546c80">
+
+
 # Bouwen 
 # Integeren 
 # Testen 
