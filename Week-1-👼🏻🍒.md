@@ -27,5 +27,8 @@ Mijn favoriete fase!!! Tijd om mijn creatieve brein te werk te zetten! Ik ben be
 
 
 # Bouwen 
+Hoe begin je? Ik ben begonnen met terug kijkend een beetje verkeerd. Ik heb namelijk te weinig tijd besteed aan het doel, ik ben namelijk begonnen met het stylen van de pagina zoals normaal maar ben ik stap vergeten in het process namelijk, hoe wil ik de database gaan gebruiken? Hoe maak ik gebruik hiervan etc. Dit waren eigenlijk de belangrijkste vragen die ik pas mid week 2 ben gaan onderzoeken. Deze week heb ik mij vooral gefocused op hoe maak ik deze pagina met css:
+
+
 # Integeren 
 # Testen 
