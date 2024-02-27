@@ -27,8 +27,21 @@ Mijn favoriete fase!!! Tijd om mijn creatieve brein te werk te zetten! Ik ben be
 
 
 # Bouwen 
-Hoe begin je? Ik ben begonnen met terug kijkend een beetje verkeerd. Ik heb namelijk te weinig tijd besteed aan het doel, ik ben namelijk begonnen met het stylen van de pagina zoals normaal maar ben ik stap vergeten in het process namelijk, hoe wil ik de database gaan gebruiken? Hoe maak ik gebruik hiervan etc. Dit waren eigenlijk de belangrijkste vragen die ik pas mid week 2 ben gaan onderzoeken. Deze week heb ik mij vooral gefocused op hoe maak ik deze pagina met css:
+Hoe begin je? Ik ben begonnen met terug kijkend een beetje verkeerd. Ik heb namelijk te weinig tijd besteed aan het doel, ik ben namelijk begonnen met het stylen van de pagina zoals normaal maar ben ik stap vergeten in het process namelijk, hoe wil ik de database gaan gebruiken? Hoe maak ik gebruik hiervan etc. Dit waren eigenlijk de belangrijkste vragen die ik pas mid week 2 ben gaan onderzoeken. Deze week heb ik mij vooral gefocused op hoe maak ik deze pagina met css, wat natuurlijk niet al te interessant is omdat ik hier niks nieuws in heb verwerkt. Mocht je toch een kijkje willen nemen: [css ](https://github.com/MisahSaid/connect-your-tribe-squad-page/blob/main/public/styles/style.css) 
 
+Wel heb ik samen met Krijn gekeken naar hoe ik gebruik kon maken van de data en minder code hoefde te schrijven door gebruik te maken van de data
 
+```js 
+
+    <ul class="person">
+        <% persons.forEach(person => { %>
+          <li>
+            <a href="./person/<%= person.id %>"><%= person.name %></a>
+            <img src="/images/<%= person.name.toLowerCase() %>-sonny.png">
+          </li>
+        <% }) %>
+    </ul>    
+
+```
 # Integeren 
 # Testen 
