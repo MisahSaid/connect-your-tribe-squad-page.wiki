@@ -44,4 +44,7 @@ Wel heb ik samen met Krijn gekeken naar hoe ik gebruik kon maken van de data en 
 
 ```
 # Integeren 
+Helaas is dit onderdeel nog niet gelukt omdat ik cycle niet meer kan gebruiken zonder te betalen:
+<img width="1382" alt="Screenshot 2024-02-27 at 13 31 57" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/94b3a076-bf96-43e6-81eb-929d5cc91034">
+
 # Testen 
