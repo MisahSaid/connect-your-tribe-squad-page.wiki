@@ -48,3 +48,12 @@ Helaas is dit onderdeel nog niet gelukt omdat ik cycle niet meer kan gebruiken z
 <img width="1382" alt="Screenshot 2024-02-27 at 13 31 57" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/94b3a076-bf96-43e6-81eb-929d5cc91034">
 
 # Testen 
+Er staat niet super veel maar toch kunnen we kijken naar wat we eventueel volgende week al kunnen aanpakken.
+Ik heb gekeken naar tab en lighthouse. 
+
+## RESULTAAT 
+Bij het tabben kwam ik erachter dat tot nu toe je alleen door de namen heen kan tabben, daar kan dus nog wel wat aan gedaan worden.
+<img width="1499" alt="Screenshot 2024-02-27 at 13 35 39" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/6ff47bc9-f719-4fa8-8e8a-198b685a067e">
+
+
+Lighthouse resultaat:
