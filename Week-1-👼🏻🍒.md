@@ -57,3 +57,8 @@ Bij het tabben kwam ik erachter dat tot nu toe je alleen door de namen heen kan 
 
 
 Lighthouse resultaat:
+<img width="1499" alt="Screenshot 2024-02-27 at 13 38 30" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/e0d61d17-7541-4dd7-8c32-21226ac4d6e8">
+
+<img width="698" alt="Screenshot 2024-02-27 at 13 39 06" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/27a9334d-98a0-4690-a8a1-f5d6d9639977">
+
+<img width="698" alt="Screenshot 2024-02-27 at 13 39 20" src="https://github.com/MisahSaid/connect-your-tribe-squad-page/assets/144008464/bc2fcf49-08d2-4d55-9554-e2102fd6cc03">
